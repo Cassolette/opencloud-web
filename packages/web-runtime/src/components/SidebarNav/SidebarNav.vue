@@ -13,11 +13,14 @@
             :disabled="isFloatingActionButtonDisabled"
             appearance="filled"
             color-role="primary"
-            class="oc-app-floating-action-button w-full"
+            class="oc-app-floating-action-button min-h-11 max-w-[70%] px-4"
             @click="floatingActionButton.handler?.()"
           >
             <oc-icon :icon="floatingActionButton.icon" />
-            <span v-text="floatingActionButton.label()" />
+            <span
+              class="wrap-break-word line-clamp-2 font-semibold"
+              v-text="floatingActionButton.label()"
+            />
           </oc-button>
           <template
             v-if="floatingActionButton.dropComponent && floatingActionButton.mode() === 'drop'"
