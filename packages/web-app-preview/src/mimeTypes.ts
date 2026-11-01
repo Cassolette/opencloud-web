@@ -22,5 +22,7 @@ export const mimeTypes = [
   'video/mp4',
   'video/quicktime',
   'video/webm',
-  'video/x-matroska'
+  'video/x-matroska',
+  // EDIT: addon patch
+  'image/jxl'
 ]
