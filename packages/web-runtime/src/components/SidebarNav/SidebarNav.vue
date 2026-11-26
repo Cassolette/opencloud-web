@@ -4,8 +4,8 @@
     :aria-label="$gettext('Sidebar')"
     class="bg-role-surface-container z-40 flex flex-col rounded-l-xl overflow-x-hidden overflow-y-auto transition-all duration-350 ease-[cubic-bezier(0.34,0.11,0,1.12)] max-w-[230px] min-w-[230px]"
   >
-    <div class="flex flex-col grow">
-      <nav class="oc-sidebar-nav mt-3 px-1" :aria-label="$gettext('Sidebar navigation menu')">
+    <div class="flex flex-col grow mt-3">
+      <nav class="oc-sidebar-nav px-1" :aria-label="$gettext('Sidebar navigation menu')">
         <div v-if="floatingActionButton && !isTablet" class="pb-3 px-2">
           <oc-button
             :id="getButtonId(floatingActionButton.id)"
@@ -46,7 +46,7 @@
       </nav>
       <custom-component-target :extension-point="dynamicExtensionPointMain" />
     </div>
-    <div class="flex flex-col gap-2">
+    <div class="flex flex-col gap-2 mb-3">
       <custom-component-target :extension-point="dynamicExtensionPointBottom" />
       <support-card v-if="!options.disableSponsorLink && !isEmbedModeEnabled" class="mx-3 mt-4" />
       <div
